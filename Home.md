@@ -27,7 +27,7 @@ Please use data to answer the question, “Which are the most valued data scienc
 ## Workflow
 
 - Jeff: Document notes thus far on data pull (Fri)
-- Donald:  initial cleanup and pull of keywords/terms from raw dataset (Fri)
+- Donald & Mark:  initial cleanup and pull of keywords/terms from raw dataset (Fri)
 - Nick:  transform and load into SQLite db (Sat)
 - All: Collab on analysis and findings (Sun)
 
