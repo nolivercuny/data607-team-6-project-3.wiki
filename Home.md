@@ -35,3 +35,6 @@ Please use data to answer the question, “Which are the most valued data scienc
 
 - Sunday 2pm ET / 1pm CT -- Zoom
 
+## Presentation
+
+- Signing up for Wednesday Oct 20th
