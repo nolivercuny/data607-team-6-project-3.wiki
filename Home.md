@@ -16,7 +16,7 @@ Please use data to answer the question, “Which are the most valued data scienc
 
 - Multi-step approach:  
  - scan full dataset for top keywords/terms...  
- - identify then search for presence job-by-job
+ - identify then search for keyword presence job-by-job
  - load database with jobs table, skills table, "join"
  - analysis
 
