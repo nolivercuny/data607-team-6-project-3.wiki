@@ -12,3 +12,26 @@ Please use data to answer the question, “Which are the most valued data scienc
 - LinkedIn public profiles of employed data scientists and what skills they list
 - StackOverflow data science related pages
 
+## Processing 
+
+- Multi-step approach:  
+ - scan full dataset for top keywords/terms...  
+ - identify then search for presence job-by-job
+ - load database with jobs table, skills table, "join"
+ - analysis
+
+## Tools
+- Tokenizing package (NLTK?)
+- Sqlite?
+
+## Workflow
+
+- Jeff: Document notes thus far on data pull (Fri)
+- Donald:  initial cleanup and pull of keywords/terms from raw dataset (Fri)
+- Nick:  transform and load into SQLite db (Sat)
+- All: Collab on analysis and findings (Sun)
+
+## Meets
+
+- Sunday 2pm ET / 1pm CT -- Zoom
+
